@@ -1,6 +1,6 @@
 ### Hey, I'm Mohamed Dewidar
 
-Senior fullstack engineer (TypeScript, React, Next.js, Node, Postgres). 8+ years building enterprise SaaS. Evenings and weekends, I design, build, and ship my own products end to end: web, native iOS, backend, billing.
+Senior software engineer with eight years of TypeScript in production. At work I build Angular web apps used in US warehouses. Evenings and weekends, I design, build and ship my own products end to end: web, native iOS, backend, billing.
 
 **Live now**
 
